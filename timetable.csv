@@ -1,0 +1,9 @@
+line,stop_id,scheduled_arrival_local,sequence
+Blue,NCT,08:12,1
+Blue,GCS,08:29,2
+Blue,CAB,08:44,3
+Blue,OBS,08:57,4
+Amber,NCT,08:10,1
+Amber,GCS,08:30,2
+Amber,CAB,08:50,3
+Amber,EST,09:05,4

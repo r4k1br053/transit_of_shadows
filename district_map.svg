@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+<rect width="1100" height="760" fill="#edf2f4"/>
+<path d="M0 280 C220 250 320 330 520 300 S850 250 1100 300" stroke="#8ecae6" stroke-width="75" fill="none"/>
+<path d="M120 100 L420 100 L420 350 L720 350" fill="none" stroke="#2878b5" stroke-width="8"/>
+<path d="M120 100 L420 100 L420 350 L850 540" fill="none" stroke="#e09f3e" stroke-width="5" stroke-dasharray="12 8"/>
+<g font-family="Arial" font-size="20" fill="#14213d">
+<text x="70" y="55">ASTER QUAY — SYNTHETIC CITY TRANSIT MAP</text>
+<text x="60" y="155">North Clock Tower (NCT)</text>
+<text x="455" y="155">Glass Conservatory (GCS)</text>
+<text x="455" y="405">Canal Arch Bridge (CAB)</text>
+<text x="750" y="335">Observatory Terminal (OBS)</text>
+<text x="850" y="585">East Terminal (EST)</text></g>
+<g fill="#14213d" stroke="white" stroke-width="5">
+<circle cx="120" cy="100" r="13"/><circle cx="420" cy="100" r="13"/><circle cx="420" cy="350" r="13"/><circle cx="720" cy="350" r="13"/><circle cx="850" cy="540" r="13"/>
+</g>
+<g font-family="Arial" font-size="15" fill="#334155">
+<text x="55" y="720">Blue Line: NCT → GCS → CAB → OBS</text>
+<text x="55" y="744">Amber Line: NCT → GCS → CAB → EST</text></g></svg>
